@@ -19,7 +19,7 @@ Target Categories:
 - '<30'
 
 Dataset Source:
-Add the original dataset source URL here.
+https://github.com/priyanithi876-ship-it/DEEP-LEARNING-BASED-HOSPITAL-HEALTHCARE-ANALYTICS-PATIENT-READMISSION-SYSTEM./blob/main/DATASET/diabetic_data.csv
 
 ## 3. Methodology
 
