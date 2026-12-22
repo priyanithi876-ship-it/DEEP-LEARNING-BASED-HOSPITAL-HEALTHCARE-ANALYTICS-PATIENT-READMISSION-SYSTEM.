@@ -8,7 +8,7 @@ import tensorflow as tf
 
 # Load saved model files
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_DIR = os.path.join(BASE_DIR, "models")
+MODEL_DIR = os.path.join(BASE_DIR,"MAIN PROJECT", "models")
 
 model = tf.keras.models.load_model(
     os.path.join(MODEL_DIR, "best_readmission_ann.keras")
