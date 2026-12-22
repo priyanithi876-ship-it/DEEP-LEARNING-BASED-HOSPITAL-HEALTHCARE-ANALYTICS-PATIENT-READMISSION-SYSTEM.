@@ -14,9 +14,9 @@ Dataset Name: diabetic_data.csv
 Target Column: readmitted
 
 Target Categories:
-- NO
-- >30
-- <30
+- 'NO'
+- '>30'
+- '<30'
 
 Dataset Source:
 Add the original dataset source URL here.
